@@ -1,0 +1,6 @@
+UNIT name=windowed_abc blocks=1 block_cost=22121 true=true tree_bytes=1621
+UNIT name=windowed_200B blocks=2 block_cost=44232 true=true tree_bytes=1621
+UNIT name=windowed_300B blocks=3 block_cost=66342 true=true tree_bytes=1621
+SLOPE per_compression=22111
+LINEAR first=22111 second=22110
+HMAC_SHA512_LOWER_BOUND=88444 (4 compressions; packing glue and the fixed script overhead excluded)

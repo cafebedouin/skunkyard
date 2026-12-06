@@ -1,0 +1,10 @@
+BIP32 self-check against the depth-4 xpub vector (m/44'/429'/0'/0): MATCH
+R1 honest reveal at depth 2: verifies
+R1 honest reveal at depth 3: verifies
+R1 honest reveal at depth 4: verifies
+R2 xpub leaked at depth 3, attacker reveals at depth 3: VERIFIES (forgery)
+R2 xpub leaked at depth 3, attacker reveals at depth 4: VERIFIES (forgery)
+R2 xpub leaked at depth 4, attacker reveals at depth 4: VERIFIES (forgery)
+R3 fresh nodes at depths 2 and 3 that land on the box key: 0 of 4000 (expected 0; each is a 2^-256 event)
+R3b climbing from depth 4 to depth 3 needs c3 (IL = HMAC-SHA512(c3, P3 || 0)); with c3 unseen there is no equation to solve
+R4 deepest safe reveal: nothing exported -> depth 4; depth-4 xpub exported -> depth 3; depth-3 xpub exported -> depth 2

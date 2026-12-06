@@ -1,0 +1,9 @@
+P2PK boxes at 1,931,740: 3,028,249 (all); 951,888 hold 99 % of P2PK ERG.
+
+| rescue shape | inputs a full block | binding | all boxes, 100 % | 50 % | 10 % | 99 % of value, 10 % |
+|---|---|---|---|---|---|---|
+| node-rule rescue (L1/L2/L4), check free | 2,842 | cost | 1,066 blocks (1.5 d) | 2,131 blocks (3.0 d) | 10,655 blocks (14.8 d) | 3,349 blocks (4.7 d) |
+| node-rule rescue, check = one more Schnorr | 1,421 | cost | 2,131 blocks (3.0 d) | 4,262 blocks (5.9 d) | 21,311 blocks (29.6 d) | 6,699 blocks (9.3 d) |
+| rescue checked in script (one HMAC-SHA512 + exp a box) | 87 | cost | 34,807 blocks (48.3 d) | 69,615 blocks (96.7 d) | 348,075 blocks (483.4 d) | 109,412 blocks (152.0 d) |
+| a PQ signature on every box: WOTS+ n32 w16 | 165 | cost | 18,353 blocks (25.5 d) | 36,706 blocks (51.0 d) | 183,530 blocks (254.9 d) | 57,690 blocks (80.1 d) |
+| a PQ signature on every box: SLH-DSA-SHA2-128s | 41 | cost | 73,860 blocks (102.6 d) | 147,719 blocks (205.2 d) | 738,597 blocks (1,025.8 d) | 232,168 blocks (322.5 d) |

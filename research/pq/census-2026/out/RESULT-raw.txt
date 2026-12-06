@@ -1,0 +1,71 @@
+# census-2026 at H=1931740; explorer https://api.ergo.aap.cornell.edu/api/v1; walk T0=1931977 T1=1932030; boxes by source {'w': 3120391, 'r': 2799, 'g': 1}
+boxes 3,123,191; total 97,739,925.000000000 ERG; genesis supply 97,739,925.000000000; invariant PASS
+max settlement height among boxes: 1931740 (must be <= 1931740)
+
+category               boxes                       ERG  pct_supply  pct_ex_protocol
+p2pk               3,028,249      77,810,268.564538971     79.6095          93.0181
+p2pk_other                 3               0.113900000      0.0000           0.0000
+mining_reward         27,205         179,000.531433948      0.1831           0.2140
+p2s_with_key          26,976       2,822,142.039545089      2.8874           3.3737
+p2s_no_key            33,348       2,839,274.830041923      2.9049           3.3942
+p2sh                       2               0.109000000      0.0000           0.0000
+unparseable               13               6.161999998      0.0000           0.0000
+protocol               7,395      14,089,232.649540072     14.4150                -
+EXPOSED                           80,811,411.249418005     82.6800          96.6058
+
+protocol boxes: emission 1 box(es) 759,279.000000000; foundation 14 box(es) 1.441790072; no_premine_proof 1 box(es) 1.000000000; pay_to_reemission 7378 box(es) 343,376.871750000; reemission 1 box(es) 12,986,574.335999999
+p2s_with_key by reason: prove_dlog 2,454,673.650610817; create_prove_dlog 364,980.820893297; create_prove_dh_tuple 2,487.568040975
+
+published definition of non-protocol (total - 1 ERG - emission - reemission - pay-to-reemission): 83,650,693.792250007
+  measured plain p2pk share of it: 93.0181 %
+  published residual 'p2pk' minus measured p2pk: 0.555461030 ERG (published 77,810,269.120 is quoted to the milli-ERG)
+
+non-empty P2PK keys: 145,090
+  top     1:        5,315,682.336510151 ERG  6.8316 % of p2pk
+  top     3:        9,279,381.967465989 ERG  11.9257 % of p2pk
+  top    10:       15,182,345.030700453 ERG  19.5120 % of p2pk
+  top    20:       19,942,970.917876832 ERG  25.6303 % of p2pk
+  top    50:       27,507,877.828138310 ERG  35.3525 % of p2pk
+  top   100:       36,076,123.405783705 ERG  46.3642 % of p2pk
+  top   500:       53,706,461.163860410 ERG  69.0223 % of p2pk
+  top  1000:       59,796,858.843108259 ERG  76.8496 % of p2pk
+  top  9922:       75,236,580.901720151 ERG  96.6924 % of p2pk
+  keys >= 363.7 ERG: 9,922 holding 96.6924 %
+  top 5 keys: key prefix | ERG | boxes | largest box ERG | oldest creationHeight
+    03f3f44c9e80e2ce… | 5,315,682.336510151 | 22 | 5,266,624.307318342 | 1929891
+    03b1668d64532c10… | 2,473,149.619122575 | 1,835 | 29,999.999050000 | 1074104
+    02ab40333c8af955… | 1,490,550.011833263 | 227 | 12,037.504700000 | 1094094
+    026fb2431e9dec6d… | 1,000,006.180419000 | 11 | 920,000.134500000 | 1094094
+    0385b6cd41b193f3… | 910,001.389019000 | 10 | 810,001.054600000 | 1094094
+  value coverage: 50 % of P2PK ERG in the largest 245 boxes; 90 % of P2PK ERG in the largest 10,453 boxes; 99 % of P2PK ERG in the largest 951,888 boxes; 99.9 % of P2PK ERG in the largest 1,985,610 boxes; all 3,028,249 boxes
+  P2PK boxes under 0.01 ERG: 775,126
+
+age buckets (H - creationHeight), p2pk: <131400: 481,451 boxes 26,160,389.509150721 | 131400-262799: 482,928 boxes 7,804,379.102183750 | 262800-525599: 853,384 boxes 17,180,595.516532183 | 525600-788399: 487,277 boxes 19,388,490.540482771 | 788400-1051199: 723,100 boxes 7,275,430.686428651 | >=1051200: 109 boxes 983.209760895
+
+SigmaUSD bank box (holds 7d672d1def47…): 41e035519309d51f… 1,581,040.408834954 ERG
+top 25 non-P2PK, non-protocol templates by ERG: template | category | boxes | ERG | name | tree prefix
+  44f78dee2f47 | p2s_with_key | 2,846 | 2,406,950.706093365 | unknown | 100b040c08cd025962834377
+  246e14059ac2 | p2s_no_key | 2 | 1,581,040.409334954 | SigmaUSD bank v0.4 (SUSD Bank V2 NFT) | 102a0400040004000e20011d
+  2dcc7830afe8 | p2s_no_key | 286 | 659,710.153368218 | ErgoDEX v1 N2T pool (ERG:token) | 1999030f0400040204020404
+  7df7d49c6805 | p2s_with_key | 1,150 | 315,634.832607591 | unknown | 100304000e20a96b8049f074
+  c9162bd02adb | p2s_no_key | 1 | 292,615.109709675 | unknown | 100e04020400040004000400
+  961e872f7ab7 | mining_reward | 27,205 | 179,000.531433948 | time-locked key (HEIGHT >= creation + n && key): keyless only as rent | 100204a00b08cd02a1f56716
+  0c7face721e4 | p2s_no_key | 274 | 129,430.500000000 | Rosen Bridge AWC (rspv3ErgoAWC, RSN) [inferred] | 101b04000400040204020e20
+  8b5dac35309d | p2s_no_key | 5 | 56,066.589985848 | unknown | 100a04020400040204000400
+  1151628ab5a4 | p2s_no_key | 76 | 52,800.100000000 | unknown | 101b04000400040204020e20
+  b05e92b987d2 | p2s_with_key | 822 | 31,880.279750000 | unknown | 10060e2002d1541415c32352
+  93cd1a009168 | p2s_no_key | 3 | 13,722.113617764 | unknown | 104004000480897a04000400
+  9b3662e969d8 | p2s_with_key | 32 | 12,919.330116200 | unknown | 1008040808cd022e01108cf7
+  213dd61e3965 | p2s_no_key | 1 | 11,668.128860022 | unknown | 107304000402040204040404
+  edacb0e6bc89 | p2s_no_key | 12 | 10,800.013000000 | unknown | 10060400040004020580897a
+  9259d83f4f6b | p2s_no_key | 2 | 10,234.754008830 | unknown | 10270400040004000e2054ac
+  fb3ae00c2072 | p2s_with_key | 17 | 10,054.012900000 | unknown | 1006040608cd02509a6378da
+  37fb5a08c659 | p2s_with_key | 1,055 | 8,008.569178727 | unknown | 100208cd03526503f11909dc
+  db697243c2c8 | p2s_with_key | 5 | 8,000.001000000 | unknown | 104204000601010400040204
+  60aac1d5559a | p2s_with_key | 714 | 6,009.809547178 | unknown | 100208cd02483965d64c5b5a
+  37142e749788 | p2s_no_key | 6 | 5,347.770472222 | unknown | 10040e20308c15dff8a4afbb
+  140682a45375 | p2s_with_key | 40 | 4,745.110000000 | unknown | 19f1042105c09a0c05f02e05
+  2de640e37a49 | p2s_no_key | 4 | 3,554.991082805 | LithosDex liquidity pool (ERG:LIT; NFT, LIT, provision) | 1bbe10650400040204020404
+  1075bf307c7f | p2s_with_key | 17 | 3,280.275355000 | unknown | 1004040608cd0242f7b67945
+  98d2bb7e8f85 | p2s_no_key | 33 | 3,222.140600000 | unknown | 100704000400040104040400
+  210681f345e0 | p2s_with_key | 41 | 2,476.875440975 | unknown | 10040e2102be36e9707f63a2

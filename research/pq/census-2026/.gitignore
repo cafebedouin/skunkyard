@@ -1,0 +1,5 @@
+raw/
+work/
+target/
+out/restore.json
+out/genesis-nopremine.node.json

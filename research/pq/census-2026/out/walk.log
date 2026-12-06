@@ -1,0 +1,85 @@
+T0 tip 1931977 at 1796517381; walking 0..1931740 from https://api.ergo.aap.cornell.edu/api/v1
+walk: 50/1258 ranges
+walk: 100/1258 ranges
+walk: 150/1258 ranges
+walk: 200/1258 ranges
+walk: 250/1258 ranges
+walk: 300/1258 ranges
+walk: 350/1258 ranges
+walk: 400/1258 ranges
+walk: 450/1258 ranges
+walk: 500/1258 ranges
+walk: 550/1258 ranges
+walk: 600/1258 ranges
+961536-963071: HTTP Error 503: Service Unavailable; retry
+walk: 650/1258 ranges
+walk: 700/1258 ranges
+walk: 750/1258 ranges
+walk: 800/1258 ranges
+1236480-1238015: HTTP Error 503: Service Unavailable; retry
+1238016-1239551: HTTP Error 503: Service Unavailable; retry
+1238016-1239551: HTTP Error 503: Service Unavailable; retry
+1238016-1239551: HTTP Error 503: Service Unavailable; retry
+1238016-1239551: HTTP Error 503: Service Unavailable; retry
+1238016-1239551: split at 1238783
+walk: 850/1258 ranges
+walk: 900/1258 ranges
+walk: 950/1258 ranges
+walk: 1000/1258 ranges
+1602048-1603583: HTTP Error 503: Service Unavailable; retry
+1608192-1609727: HTTP Error 503: Service Unavailable; retry
+1602048-1603583: HTTP Error 503: Service Unavailable; retry
+1608192-1609727: HTTP Error 503: Service Unavailable; retry
+1602048-1603583: HTTP Error 503: Service Unavailable; retry
+1608192-1609727: HTTP Error 503: Service Unavailable; retry
+1608192-1609727: HTTP Error 503: Service Unavailable; retry
+1602048-1603583: HTTP Error 503: Service Unavailable; retry
+1602048-1603583: split at 1602815
+1608192-1609727: split at 1608959
+1608192-1608959: HTTP Error 503: Service Unavailable; retry
+1608192-1608959: HTTP Error 503: Service Unavailable; retry
+1602816-1603583: HTTP Error 503: Service Unavailable; retry
+1602816-1603583: HTTP Error 503: Service Unavailable; retry
+1608192-1608959: HTTP Error 503: Service Unavailable; retry
+1602816-1603583: HTTP Error 503: Service Unavailable; retry
+1608192-1608959: HTTP Error 503: Service Unavailable; retry
+1608576-1608959: HTTP Error 503: Service Unavailable; retry
+1608576-1608959: HTTP Error 503: Service Unavailable; retry
+1608576-1608959: HTTP Error 504: Gateway Time-out; retry
+1660416-1661951: HTTP Error 503: Service Unavailable; retry
+1661952-1663487: HTTP Error 503: Service Unavailable; retry
+1608576-1608959: HTTP Error 503: Service Unavailable; retry
+1608768-1608959: HTTP Error 503: Service Unavailable; retry
+1608768-1608959: HTTP Error 503: Service Unavailable; retry
+1608768-1608959: HTTP Error 503: Service Unavailable; retry
+1608768-1608959: HTTP Error 503: Service Unavailable; retry
+1608768-1608863: HTTP Error 503: Service Unavailable; retry
+1608768-1608863: HTTP Error 503: Service Unavailable; retry
+1608768-1608863: HTTP Error 503: Service Unavailable; retry
+1608768-1608863: HTTP Error 503: Service Unavailable; retry
+1608960-1609727: HTTP Error 503: Service Unavailable; retry
+1608960-1609727: HTTP Error 503: Service Unavailable; retry
+1608960-1609727: HTTP Error 503: Service Unavailable; retry
+1608960-1609727: HTTP Error 503: Service Unavailable; retry
+1609344-1609727: HTTP Error 503: Service Unavailable; retry
+1609344-1609727: HTTP Error 503: Service Unavailable; retry
+1609344-1609727: HTTP Error 503: Service Unavailable; retry
+1609344-1609727: HTTP Error 503: Service Unavailable; retry
+1609344-1609535: HTTP Error 503: Service Unavailable; retry
+1609344-1609535: HTTP Error 503: Service Unavailable; retry
+1609344-1609535: HTTP Error 503: Service Unavailable; retry
+1609344-1609535: HTTP Error 503: Service Unavailable; retry
+1876992-1878527: HTTP Error 503: Service Unavailable; retry
+1609344-1609439: HTTP Error 503: Service Unavailable; retry
+1881600-1883135: HTTP Error 503: Service Unavailable; retry
+1609344-1609439: HTTP Error 503: Service Unavailable; retry
+1609344-1609439: HTTP Error 503: Service Unavailable; retry
+1609344-1609439: HTTP Error 503: Service Unavailable; retry
+1915392-1916927: HTTP Error 503: Service Unavailable; retry
+1916928-1918463: HTTP Error 503: Service Unavailable; retry
+walk: 1050/1258 ranges
+walk: 1100/1258 ranges
+walk: 1150/1258 ranges
+walk: 1200/1258 ranges
+walk: 1250/1258 ranges
+{"H": 1931740, "T0": 1931977, "T1": 1932030, "started": 1796517381.1563945, "ended": 1796522760.3066766, "explorer": "https://api.ergo.aap.cornell.edu/api/v1", "ranges": 1258}

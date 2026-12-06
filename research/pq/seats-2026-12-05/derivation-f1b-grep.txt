@@ -1,0 +1,24 @@
+d7d9b66a1a164581d847bf268f303adcc99e2512fa8fdc13f6fe4923cb6352fc  ashannon@0c6114e:docs/DRAFT-EIP-LAYER1-DORMANT-BREAKGLASS.md
+== ancest: lines 
+== inherit: lines 
+== lineage: lines 
+== descend: lines 
+== parent: lines 
+== origin: lines 
+== change: lines 32 40 41 70 
+== remain: lines 18 28 48 55 74 
+== H_act: lines 29 36 38 41 42 43 44 
+== post-activation: lines 
+== after activation: lines 
+== new box: lines 
+== OUTPUTS: lines 38 62 71 72 73 
+== inclusion: lines 38 42 70 74 80 
+== creationHeight: lines 42 80 
+== legacy: lines 1 13 18 38 42 55 61 62 70 
+== 5.27: lines 69 
+== same block: lines 
+== chain: lines 22 42 50 55 
+== multiple: lines 
+== aggregate: lines 
+== sum: lines 65 
+== mempool: lines 52 

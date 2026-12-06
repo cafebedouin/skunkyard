@@ -1,0 +1,37 @@
+Work ALONE in this single turn: do NOT spawn or wait for subagents, do NOT delegate, do NOT search for
+files, do NOT run shell commands, do NOT build or execute anything, do NOT use the network. Read exactly
+these files, by these absolute paths, with your file-reading tool, then answer:
+  /tmp/comment-seats.qDyu1c/slice/CONTEXT.md
+  /tmp/comment-seats.qDyu1c/slice/DRAFT.md
+  /tmp/comment-seats.qDyu1c/slice/PR_DESCRIPTION.md
+  /tmp/comment-seats.qDyu1c/slice/THREAD.md
+  /tmp/comment-seats.qDyu1c/slice/extra/DRAFT-EIP-RULE-B-KEY-DERIVATION.md
+  /tmp/comment-seats.qDyu1c/slice/extra/RuleBKeyDerivation.scala
+
+Give your complete answer as your final message. Then stop.
+
+You are checking a draft comment or review before it is posted on a public GitHub pull request. All URLs
+in these files were replaced with "(link removed)" to keep this offline, including any inside source
+files - do not report such a placeholder as a defect.
+
+  DRAFT.md            the draft (a review body and/or inline comments)
+  PR_DESCRIPTION.md   the pull request's own description - the author's words
+  THREAD.md           everything already said on the pull request
+  RECIPIENT_ASK.md    (if present) what the author asked reviewers to answer, and the format wanted
+  CONTEXT.md          (if present) background a newcomer needs
+  commits/, extra/    the diffs and source files the draft talks about
+
+Task A - verify. For every factual statement in DRAFT.md say CONFIRMED, WRONG, or CANNOT CHECK BY
+READING, citing file and line. For each conclusion, name any condition under which it would NOT hold.
+Say explicitly whether PR_DESCRIPTION.md or THREAD.md ALREADY states or answers anything the draft
+presents as a finding or asks as a question - quote the sentence if so.
+
+Task B - what did the draft MISS? Review the change yourself, as a careful reviewer in this area. List
+concrete defects or risks the draft does not mention: file and line, a one-sentence mechanism, a severity
+(blocking / should-fix / nit). Do not pad: if you find fewer than three real issues, say so.
+
+Task C - as the recipient. At most six bullets: what is most useful, what is noise, what is overstated,
+whether each recommendation is the right one or a smaller one would do, and the single change that
+would make this more useful to you.
+
+Be concrete and brief. Do not restate the draft. If you could not open a file, say which.

@@ -62,3 +62,21 @@ The decision tree for what follows is preregistered in `DECISIONS.md`. The skunk
 - `LANDSCAPE.md`: other chains' programs checked against their own pages, and what each settles that an Ergo EIP author can reuse.
 - `rent/`: storage rent against the exposed-key stock (preregistered, measured at height 1,902,073).
 - `ROADMAP.md`, `DECISIONS.md`: the line's order of work and its preregistered decision nodes.
+
+## Added 2026-12-05: a census check, a threat matrix, the rescue and the grace window
+
+Read against a-shannon/ergo-quantum-vault at `0c6114e` (a zero-fork vault toolkit with draft EIPs).
+
+- `census-2026/`: the unspent set rebuilt at height 1,931,740 (3,123,191 boxes, summing to the genesis supply to the
+  nanoERG) against that repository's published census. Its figures hold: plain P2PK 77,810,268.565 ERG (93.02 % of
+  non-protocol ERG), and the box counts it gives for the largest keys are exact.
+- `rule-b-crosscheck/`: its Rule B derivation draft reproduces option B's vectors (topic 5385); its §2.4 `expand` text
+  describes a different function from its code and its own vector.
+- `threat-model/`: attackers × exposures × defences, preregistered and filled from the census, with findings against
+  the draft break-glass rule (one executed in `lane4/`).
+- `rescue/`: which BIP32 node a seed-knowledge rescue may reveal (`reveal_rule.py`), SHA-512 measured in ErgoScript
+  (`sha512/`), and the grace window by rescue shape (`throughput.py`).
+- `seats-2026-12-05/`: the review record of the issue drafts in those folders.
+
+Some files cite `LIFECYCLE.md` (thresholds by software lifecycle, written 2026-11-01). That note is not yet on this
+branch; the citations are to its trajectory estimates, which are labelled there as secondary sources and guesses.

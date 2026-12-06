@@ -1,0 +1,12 @@
+MATCH  root.key
+MATCH  root.chain
+MATCH  leaf(0,1,0,0)
+MATCH  vault0 commitment
+MATCH  leaf(0,2,0,0)
+MATCH  expand(leaf(0,2,0,0),slh-dsa-sha2-128s,48)
+MATCH  scheme 3 schedule root
+
+expand as both implementations compute it, HMAC-SHA512(leaf, label)[0..48]:
+  9b1a103a2e727a557cb3d321f9c36b88dad9242c9c88ab350739cfb78d7ca9f8f8739c94ad3953a3f21d4760a2a7d3e1  = the draft's published vector
+expand as the draft's section 2.4 writes it, HMAC-SHA512(leaf, label || 0x00 || be32(0))[0..48]:
+  0462c16a53cf3d37f63cc3ec1029a77d5ceafc3e21c78b665798d1722da235da42e8ea1e26e8bd0fe78a229ba95a4301  != the published vector

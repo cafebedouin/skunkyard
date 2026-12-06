@@ -1,0 +1,6 @@
+UNIT name=sha512_abc blocks=1 block_cost=494240 true=true tree_bytes=1666
+UNIT name=sha512_200B blocks=2 block_cost=988468 true=true tree_bytes=1666
+UNIT name=sha512_300B blocks=3 block_cost=1482696 true=true tree_bytes=1666
+SLOPE per_compression=494228
+LINEAR first=494228 second=494228
+HMAC_SHA512_LOWER_BOUND=1976912 (4 compressions; packing glue and the fixed script overhead excluded)

@@ -1,0 +1,3 @@
+SPLIT rounds_only(80, schedule given) -> Right((15911,true,1142))
+SPLIT one_round(fold of 1) -> Right((208,true,1014))
+SPLIT zero_rounds(fold of 0) -> Right((11,true,1010))
