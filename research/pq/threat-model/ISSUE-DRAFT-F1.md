@@ -1,6 +1,5 @@
 <!-- DRAFT v3 (after the inside and outside seats), not posted. Target: a-shannon/ergo-quantum-vault, new issue (a forum 5447
-reply instead is the operator's choice, not both). The script is 100+ lines: publish Lane4.scala + run.sh as a gist
-or branch with the sha256 below before posting, and replace LINK. Needs the outside seats' read and the operator's go. -->
+reply instead is the operator's choice, not both). The script is published at skunkyard branch pq-2026-12, commit 97cfa57 (linked below). Needs the outside seats' read and the operator's go. -->
 
 **Title:** Break-glass Lane 4: one `OUTPUTS(0)` change output satisfies every input in the transaction
 
@@ -44,5 +43,5 @@ Run with it, every input after the first is refused, and two boxes with their ow
 `fixed:` lines). It ties output order to input order, so the fee output goes after the change outputs. A two-input,
 one-change case would make a useful test vector. (A separate issue covers the change box's own scope.)
 
-Reproduction: `bash run.sh` (needs a JDK and coursier `cs`) at LINK; `Lane4.scala` sha256 `acc8fa8c…58b6`, `run.sh`
+Reproduction: `bash run.sh` (needs a JDK and coursier `cs`) at [skunkyard `research/pq/threat-model/lane4`](https://github.com/cafebedouin/skunkyard/tree/97cfa57a6c316407c832954b6c164b360bcb58e2/research/pq/threat-model/lane4); `Lane4.scala` sha256 `acc8fa8c…58b6`, `run.sh`
 `451875e9…b820`. It prints one `CASE` line per input; the table above is the `as_drafted:` lines.

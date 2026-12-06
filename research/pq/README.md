@@ -76,6 +76,8 @@ Read against a-shannon/ergo-quantum-vault at `0c6114e` (a zero-fork vault toolki
   the draft break-glass rule (one executed in `lane4/`).
 - `rescue/`: which BIP32 node a seed-knowledge rescue may reveal (`reveal_rule.py`), SHA-512 measured in ErgoScript
   (`sha512/`), and the grace window by rescue shape (`throughput.py`).
+- `xpub-interop/`: which extended public key a wallet should export. EIP-3 names `m/44'/429'/0'/0`; an export of
+  `m/44'/429'/0'` gives an appkit watcher other addresses (executed with appkit 6.0.1).
 - `seats-2026-12-05/`: the review record of the issue drafts in those folders.
 
 Some files cite `LIFECYCLE.md` (thresholds by software lifecycle, written 2026-11-01). That note is not yet on this

@@ -31,3 +31,13 @@ issues or PRs on the repo yet, and ran the comment linter. Its points and what w
   flagged to the operator.
 
 **Together or separately:** two separate issues, posted together; if staggered, Rule B first.
+
+## F2 and F3, 2026-12-05
+
+**F2: send with changes, after the Lane 4 issues.** "It does not name that the keys become classically known" was
+contradicted by "permanently exposed" (reworded); the strongest citation, "so no mempool observer can front-run the
+reveal", was missing (added); "each round costs up to `D_max`" was wrong either way (cut); later receipts are outside
+scope, not drippable (cut with point 2); the falsifier could not reach the mempool case (reworded); the fix's cost
+(anyone freezing anyone's boxes) must be stated or the fix narrowed (narrowed to Lane 4, with the cost stated).
+**F3: do not send** (the scenario is refutable in one sentence; a spec-clarity point survives). **Batch:** three now
+(Rule B, F1, F1b), F2 after his reply, F3 not at all; five at once reads as a pile-on.

@@ -37,3 +37,14 @@ against forged `creationHeight`, not an inherited one. Also from the seat: the o
 undefined "canonical inclusion height" taken as inherited, which the stated intent suggests and the mechanism
 ("verifiable from UTXO inclusion height alone") does not support. Ordinary payments to legacy addresses after `H_act`
 are out of scope by the same line, plausibly by design but unstated.
+
+## Third run, F2 and F3, 2026-12-05
+
+Blind agent, break-glass draft only; its BIP32 check executed (`derivation-f2f3/bip32_demo.py`: BIP32 test vector 1
+first, then every `m/44'/429'/{0,1,2}'/0/{0,1,5}` key from `(k_429, c_429)` alone equals the seed's, "ALL MATCH").
+A1, A3, A6 VERIFIED. A2 verified literally but overworded: the draft does say "permanently exposed", it does not say
+classically. A4 VERIFIED with two corrections (a mined drip double-spends the reveal; partial sweeps are unspecified).
+A5 understated: after a reveal, Lane 2 itself lets anyone commit and sweep unlisted boxes in full; later receipts are
+outside scope. A7: listing ids and freezing lets anyone freeze anyone's boxes (no ownership proof on commits). B1,
+B2, B4 VERIFIED; **B3 overstated** (a key broken before `H_act - M_enroll` can be spent directly while the rule is
+dormant); B5's first-wins rule has costs (a lost destination is confiscation; "first" needs a total order).

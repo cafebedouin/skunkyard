@@ -1,0 +1,15 @@
+TV1 m/0H    edb2e14f9ee77d26dd93b4ecede8d16ed408ce149b6cd80b0715a2d911a0afea
+TV1 m/0H/1  3c6cb8d0f6a264c91ea8b5030fadaa8e538b020f0a387421a12de9319dc93368
+BIP32 test vector 1: PASS
+revealed k_429 567a0b9399fbd087681b3be711fe751f027536f6200279eeebe7997d0f599da2
+revealed c_429 d3515acc9da4f81442d2db5a8e8fb12c737cabee2441ad628d700c26d629eab4
+m/44'/429'/0'/0/0  sk=a3ca7664bdf3aa1b..  pk=02aac9a4325cd1404e..  match=True
+m/44'/429'/0'/0/1  sk=839239781efc877f..  pk=03b7c2f34ba2766008..  match=True
+m/44'/429'/0'/0/5  sk=a55ea7d5a4f82664..  pk=027dbe5276b05a0f70..  match=True
+m/44'/429'/1'/0/0  sk=c72672e909e34e1e..  pk=029172a540dae5ad6b..  match=True
+m/44'/429'/1'/0/1  sk=42bb52557534a83a..  pk=031db1400b4e504143..  match=True
+m/44'/429'/1'/0/5  sk=f6ee9a961724e16b..  pk=03a2db2e55b2fd2814..  match=True
+m/44'/429'/2'/0/0  sk=dbcc698ace53aec4..  pk=039b2a0fd520926124..  match=True
+m/44'/429'/2'/0/1  sk=5d6b0da8f80c0516..  pk=020757bacbae6702df..  match=True
+m/44'/429'/2'/0/5  sk=a5223a512bb6baba..  pk=02209934d62dad5fba..  match=True
+ALL MATCH

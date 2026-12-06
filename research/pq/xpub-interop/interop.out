@@ -1,0 +1,12 @@
+KEY tachys-depth3 0488b21e030f7dec… depth=3
+KEY eip3-depth4   0488b21e04ec8e38… depth=4
+CHECK tachys wallet pubkey output == rebuilt depth-3 bytes: true
+ROW key=tachys-wallet-pubkey index=0 derived=9iLAtcX9djzAxerwn45xtDejdyLzqFYsQh5mtCyoZYJRckfjjbt truth=9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC match=false
+ROW key=tachys-wallet-pubkey index=1 derived=9exVrnYXewfsAbTDLo5xjJ2DhJkMHdvLV4t3txczdZbiNoCb2gP truth=9fwAsEewLQ9EogJyX3tJRrBx6rxNoW2bUQAjcmQfUHayQaHRriS match=false
+ROW key=tachys-wallet-pubkey index=2 derived=9hAudk7Tafdib4mARPVjC5aihp7jqKFdbSaSnckhRueiWS1gUvi truth=9hPbyNYpAitbRpCesss4yGkEi4FoyECG3A2BEAZphE5N9XdTc6g match=false
+ROW key=tachys-depth3 index=0 derived=9iLAtcX9djzAxerwn45xtDejdyLzqFYsQh5mtCyoZYJRckfjjbt truth=9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC match=false
+ROW key=tachys-depth3 index=1 derived=9exVrnYXewfsAbTDLo5xjJ2DhJkMHdvLV4t3txczdZbiNoCb2gP truth=9fwAsEewLQ9EogJyX3tJRrBx6rxNoW2bUQAjcmQfUHayQaHRriS match=false
+ROW key=tachys-depth3 index=2 derived=9hAudk7Tafdib4mARPVjC5aihp7jqKFdbSaSnckhRueiWS1gUvi truth=9hPbyNYpAitbRpCesss4yGkEi4FoyECG3A2BEAZphE5N9XdTc6g match=false
+ROW key=eip3-depth4 index=0 derived=9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC truth=9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC match=true
+ROW key=eip3-depth4 index=1 derived=9fwAsEewLQ9EogJyX3tJRrBx6rxNoW2bUQAjcmQfUHayQaHRriS truth=9fwAsEewLQ9EogJyX3tJRrBx6rxNoW2bUQAjcmQfUHayQaHRriS match=true
+ROW key=eip3-depth4 index=2 derived=9hPbyNYpAitbRpCesss4yGkEi4FoyECG3A2BEAZphE5N9XdTc6g truth=9hPbyNYpAitbRpCesss4yGkEi4FoyECG3A2BEAZphE5N9XdTc6g match=true

@@ -132,21 +132,20 @@ only as text. Each finding names the narrowest change that removes it.
   binding is awkward, the alternative is a per-key sum: the change outputs to a key must total at least its inputs
   minus *k*·D_max. This is the same class the vault seat rounds kept finding, and it should have its own test vector
   in any consensus PR.
-- **F2. L2's reveal is a classical (A0) exposure of every 429' key the wallet has.** Revealing `(k_429, c_429)` lets
-  anyone derive every EIP-3 private key of that seed *classically*. After activation the other lanes still accept an
-  ordinary Schnorr proof (L4: "any legacy P2PK input … NOT using Lanes 1-3"). So (a) while the reveal transaction is
-  in the mempool, any observer can sign a conflicting L4 drip on one of the committed boxes; the box moves, its
-  `boxId` leaves the committed Merkle root, the sweep fails, and the owner must commit again and wait `N_reveal` with
-  the keys public; and (b) any box the batch missed, and any coin paid to an old address later, can be dripped by
-  anyone forever, and with F1 emptied. The draft names "one-shot" and linkability; it does not name that the reveal
-  makes the keys classical. **Narrowest fix:** after a valid L2 commit, no other lane may spend any box under that
-  seed's 429' keys (the commit marks them), or L2 inputs are exempt from L4 only through the committed sweep.
-- **F3. L1's enrollment precedence is unspecified, and a covert attacker enrolls first.** Enrollment binds
-  `(legacyPkHash, admittedPqDestScriptHash)`, "signed by `legacyPk`", maturity `M_enroll` before `H_act`. The draft
-  guards against an attacker who breaks a key *right before* activation; it does not say which enrollment wins when a
-  key has two, and a covert attacker (A3) can enroll years earlier. **Narrowest fix:** first matured enrollment per
-  key wins, and enrollment opens now, so an owner's early enrollment beats a later covert one; state that L1 offers no
-  protection against an attacker who was active before the owner enrolled.
+- **F2. L2's reveal is a classical (A0) exposure of every 429' key the wallet has (READ; the BIP32 step executed by
+  the Derivation seat, `seats-2026-12-05/derivation-f2f3/`).** §3 claims the `N_reveal` wait stops a front-run; it
+  stops only a rival Lane 2 commit. While the reveal is unconfirmed, Lane 4 accepts a drip signed with the revealed
+  keys, and a mined drip double-spends the sweep. After inclusion, Lane 2 itself is open to anyone who knows `(k, c)`:
+  they can commit, wait `N_reveal` and sweep any box the batch missed in full (the draft's "MUST commit ALL" implies
+  it), and coins paid later are outside the rule's scope altogether. **Narrowest fix:** listed box ids, and Lane 4
+  alone refusing a listed box until the reveal or a short expiry. A wider freeze lets anyone freeze anyone's boxes,
+  since commits carry no ownership proof (seat finding).
+- **F3. L1's enrollment precedence is unspecified (READ; downgraded after the seats).** Which matured enrollment a
+  rescue uses when a key has several is not said. The first version of this note called it an attack by a covert
+  machine enrolling first; both inside seats showed that overstated: whoever can sign for a key before
+  `H_act - M_enroll` can spend it directly while the rule is dormant. What remains is a specification gap for honest
+  owners (re-enrollment after a lost or rotated post-quantum key), and a first-wins rule has costs of its own (a lost
+  destination key becomes confiscation).
 - **F4. Triggers.** The NUMS canary (D4) detects only an attacker who chooses to spend it, so it is blind to A3 by
   construction; the draft lists it as optional evidence beside a vote, which is the right weight. A date-set flag is
   the only trigger that does not depend on the attacker's choices.
