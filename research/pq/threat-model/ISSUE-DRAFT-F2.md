@@ -1,4 +1,4 @@
-<!-- DRAFT v2 (after the inside seats), not posted. HOLD: send after a-shannon answers the Lane 4 issues (F1, F1b);
+<!-- DRAFT v2 (after the inside seats), not posted. WITHHELD (operator 2026-12-05). HOLD: send after a-shannon answers the Lane 4 issues (F1, F1b);
 its severity depends on how F1b is resolved, and five issues on one draft at once reads as a pile-on (Maintainer
 seat). Read, not executed; the BIP32 step is executed in seats-2026-12-05/derivation-f2f3 (bip32_demo). -->
 

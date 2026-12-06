@@ -1,4 +1,4 @@
-<!-- DRAFT v3 (after the inside seats and the outside seats), not posted. Target: a-shannon/ergo-quantum-vault, new
+<!-- POSTED 2026-12-05 as a-shannon/ergo-quantum-vault#1 on the operator's go. Was: DRAFT v3 (after the inside seats and the outside seats). Target: a-shannon/ergo-quantum-vault, new
 issue. Needs the operator's go; a further round, if any, is one no-context reader. -->
 
 **Title:** Rule B draft EIP: §2.4 `expand` does not match the code or the §4 vector

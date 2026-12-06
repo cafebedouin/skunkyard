@@ -22,7 +22,10 @@
     so it also treats an imported key as the change node.
   - Export: `mountExtendedPublicKey` writes `0488b21e` + `00` (depth 0) + zero fingerprint + zero child + the change
     node's chain code and key. So Nautilus exports the depth-4 node, with the depth byte left at 0.
-  - Not run.
+  - Import EXECUTED (`nautilus/run.sh`: its `hdKey.ts` at `8c65c2e` with its pinned `@fleet-sdk/wallet` 0.12.0, output
+    `nautilus/probe.out`): tachys's depth-3 key, hex or base58, is accepted without a warning and gives **0 of 3**
+    correct addresses (the same `9iLAtc…` as appkit); the depth-4 key gives 3 of 3. Nautilus follows EIP-3 here (the
+    key is the change node); it does not read the depth byte, so it cannot tell a depth-3 key from a depth-4 one.
 - **Post-quantum (from `../rescue/`).** Once secp256k1 falls, an exported key exposes every key below it. EIP-3 uses
   only change 0, so the depth-3 and depth-4 nodes expose the same addresses of account 0. The difference is the rescue:
   - after a depth-4 export, the depth-3 chain code stays secret, so a rescue can reveal depth 3 (one account);
@@ -42,3 +45,18 @@
 the wallet later knows its safe rescue depth. Third, tachys's own `watch` stays address-based, which is already the
 most conservative path. No consumer that needs depth 3 was found. Bitcoin's BIP-44 habit of exporting the account node
 does not carry over, because EIP-3 drops the change chain and names depth 4.
+
+## After the fix (tachys branch `eip3-pubkey`, 2026-12-05)
+
+`tachys wallet pubkey` now exports `m/44'/429'/0'/0` with depth byte 4, adds `path` and `recorded` to its answer, says
+in one line what the key reveals, and appends each showing to `pubkey-shown` beside the wallet. EXECUTED:
+- `AfterFix.scala` (`afterfix.out`): the new hex is **byte-identical** to appkit 6.0.1's
+  `serializeExtendedPublicKeyBip32` for the test phrase, and an appkit watcher fed it derives 5 of 5 addresses right.
+- `nautilus/probe.out`: Nautilus's import gives 3 of 3, hex or base58.
+- tachys test `the_public_key_is_the_one_eip3_names_and_its_showing_is_recorded` pins the appkit bytes; it fails on
+  main (depth-3 hex) and passes on the branch.
+
+Nautilus is not at fault: it does what EIP-3 says. A guard there (refuse an imported key whose depth byte is 1–3,
+the account node a generic BIP44 tool labels "account extended public key") would catch the same mistake from any
+exporter; its own export writes depth 0, so a guard cannot require 4. Nautilus's AGENTS.md and AI_POLICY.md forbid
+AI-written issues and PR descriptions and agent-submitted contributions, so nothing was posted there.

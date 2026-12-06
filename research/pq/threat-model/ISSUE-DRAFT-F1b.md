@@ -1,4 +1,4 @@
-<!-- DRAFT v2, not posted. Verified by reading the draft (lines 38, 70-73, 82 at 0c6114e); Derivation seat (S1-S6
+<!-- POSTED 2026-12-05 as a-shannon/ergo-quantum-vault#3 on the operator's go. Was: DRAFT v2. Verified by reading the draft (lines 38, 70-73, 82 at 0c6114e); Derivation seat (S1-S6
 verified, S7 corrected) and two outside seats (v1: "any size" overstated; rent re-creation escapes the same way; a
 simpler fix, dropping `< H_act`). Read, not executed: the scope gate is a node check on inclusion height, which a
 box script cannot see. Send with Rule B and F1 (operator 2026-12-05: issues on his repo), after the operator's go. -->

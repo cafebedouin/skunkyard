@@ -1,0 +1,5 @@
+TRUTH standard wallet from the phrase: 9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC 9fwAsEewLQ9EogJyX3tJRrBx6rxNoW2bUQAjcmQfUHayQaHRriS 9hPbyNYpAitbRpCesss4yGkEi4FoyECG3A2BEAZphE5N9XdTc6g
+ROW tachys-old depth-3 hex depth 3 0/3 right 9iLAtcX9djzAxerwn45xtDejdyLzqFYsQh5mtCyoZYJRckfjjbt
+ROW tachys-new depth-4 hex depth 4 3/3 right 9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC
+ROW tachys-old depth-3 base58 depth 3 0/3 right 9iLAtcX9djzAxerwn45xtDejdyLzqFYsQh5mtCyoZYJRckfjjbt
+ROW tachys-new depth-4 base58 depth 4 3/3 right 9fv2n41gttbUx8oqqhexi68qPfoETFPxnLEEbTfaTk4SmY2knYC

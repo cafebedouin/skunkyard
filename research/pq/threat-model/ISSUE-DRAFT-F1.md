@@ -1,4 +1,4 @@
-<!-- DRAFT v3 (after the inside and outside seats), not posted. Target: a-shannon/ergo-quantum-vault, new issue (a forum 5447
+<!-- POSTED 2026-12-05 as a-shannon/ergo-quantum-vault#2 on the operator's go. Was: DRAFT v3 (after the inside and outside seats). Target: a-shannon/ergo-quantum-vault, new issue (a forum 5447
 reply instead is the operator's choice, not both). The script is published at skunkyard branch pq-2026-12, commit 97cfa57 (linked below). Needs the outside seats' read and the operator's go. -->
 
 **Title:** Break-glass Lane 4: one `OUTPUTS(0)` change output satisfies every input in the transaction
